@@ -1,6 +1,6 @@
 ---
 title: "What happens when you simulate?"
-pubDate: 2026-11-30T12:00:00Z
+pubDate: 2026-03-10T12:00:00Z
 description: "Building a VHDL simulator from scratch, one compiler stage at a time"
 slug: what-happens-when-you-simulate
 published: true
@@ -13,8 +13,7 @@ import astLight from './assets/ast-light.webp';
 import astDark from './assets/ast-dark.webp';
 import simulationLoopLight from './assets/simulation-loop-light.webp';
 import simulationLoopDark from './assets/simulation-loop-dark.webp';
-import nexsimWaveformsLight from './assets/nexsim-waveforms-light.webp';
-import nexsimWaveformsDark from './assets/nexsim-waveforms-dark.webp';
+import nexsimWaveforms from './assets/nexsim-waveforms.webp';
 
 > I originally wrote this article for issue #2 of [Hardware Thrashers](https://hardwarethrashersofx.com/), but unfortunately that issue didn't come to fruition. So I'm cross posting it here.
 
@@ -274,7 +273,7 @@ There's a lot more detail to it than what I covered here but I wanted to cover t
 
 In Nexsim, the product has an engine exactly like the one described here, wired up to web and desktop apps. The apps implement a waveform viewer so we can view the results of the simulation. Much like apps like GTKWave and Surfer.
 
-<DitheredImage light={nexsimWaveformsLight} dark={nexsimWaveformsDark} alt="The Nexsim app showing a vector_bitwise_ops testbench: a file list, signal tree, waveform viewer over 50 ns, and engine logs" />
+<img src={nexsimWaveforms.src} width={nexsimWaveforms.width} height={nexsimWaveforms.height} loading="lazy" decoding="async" alt="The Nexsim app showing a vector_bitwise_ops testbench: a file list, signal tree, waveform viewer over 50 ns, and engine logs" />
 
 So as of now, I have source code to behavioral simulation. There's much more to tackle, not to mention synthesis.
 

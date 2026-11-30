@@ -1,13 +1,15 @@
-<svg width="50" height="50" viewBox="0 0 50 50" xmlns="http://www.w3.org/2000/svg">
+<svg width="50" height="50" viewBox="0 0 50 50" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
   <style>
-    rect {
-      fill: #e6effb;
-    }
+    .bg { fill: #e6effb; }
+    .ink { fill: #142033; }
+    .cursor { fill: #526077; }
     @media (prefers-color-scheme: dark) {
-      rect {
-        fill: #0a2675;
-      }
+      .bg { fill: #0a2675; }
+      .ink { fill: #ddd8cc; }
+      .cursor { fill: #9da6b7; }
     }
   </style>
-  <rect width="50" height="50" rx="5"/>
+  <rect class="bg" width="50" height="50" rx="5"/>
+  <g class="ink"><rect x="7" y="13" width="4" height="4"/><rect x="11" y="13" width="4" height="4"/><rect x="15" y="13" width="4" height="4"/><rect x="19" y="13" width="4" height="4"/><rect x="23" y="13" width="4" height="4"/><rect x="7" y="17" width="4" height="4"/><rect x="15" y="17" width="4" height="4"/><rect x="23" y="17" width="4" height="4"/><rect x="7" y="21" width="4" height="4"/><rect x="15" y="21" width="4" height="4"/><rect x="23" y="21" width="4" height="4"/><rect x="7" y="25" width="4" height="4"/><rect x="15" y="25" width="4" height="4"/><rect x="23" y="25" width="4" height="4"/><rect x="7" y="29" width="4" height="4"/><rect x="15" y="29" width="4" height="4"/><rect x="23" y="29" width="4" height="4"/><rect x="7" y="33" width="4" height="4"/><rect x="15" y="33" width="4" height="4"/><rect x="23" y="33" width="4" height="4"/></g>
+  <rect class="cursor" x="31" y="33" width="12" height="4"/>
 </svg>
