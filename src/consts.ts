@@ -1,6 +1,6 @@
 export const SITE_TITLE = 'matricy';
 export const SITE_DESCRIPTION = 'Compilers, games, and tools built by hand';
-export const SITE_URL = process.env.SITE_URL || 'https://example.com';
+export const SITE_URL = process.env.SITE_URL || 'https://matricy.tech';
 
 export const PORTRAIT: { light: string; dark?: string } | undefined = {
   light: '/portrait-light.webp',
