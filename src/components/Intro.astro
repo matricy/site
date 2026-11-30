@@ -11,7 +11,16 @@ import { Content } from '@/content/intro.mdx';
     margin-bottom: 3em;
   }
 
-  section :global(p) {
+  section :global(p),
+  section :global(ul) {
     margin-bottom: 1em;
+  }
+
+  section :global(ul) {
+    padding-inline-start: 1.2em;
+  }
+
+  section :global(li) {
+    margin-bottom: 0.25em;
   }
 </style>
